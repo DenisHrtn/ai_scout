@@ -1,0 +1,7 @@
+EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+DEFAULT_PERSIST_DIR = "n8n_data/chroma_db"
+DEFAULT_COLLECTION = "cases"
+
+RAG_CANDIDATE_POOL = 8
+RAG_MAX_RESULTS = 2
+RAG_MAX_DISTANCE = 1.35

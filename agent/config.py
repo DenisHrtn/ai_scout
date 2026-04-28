@@ -1,0 +1,6 @@
+import os
+
+OLLAMA_BASE_URL = os.environ.get("OLLAMA_BASE_URL", "http://127.0.0.1:11434")
+MODEL_NAME = os.environ.get("OLLAMA_MODEL", "llama3.1")
+EXTRACTOR_TEMPERATURE = 0.0
+GENERATOR_TEMPERATURE = 0.2
